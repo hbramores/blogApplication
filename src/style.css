@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #efe5d8;
+  color: #3e2c23;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.app-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.journal-page {
+  width: 100%;
+}
+
+.journal-panel {
+  background: #f8f0e6;
+  border: 1px solid #d7c3ae;
+  border-radius: 8px;
+  box-shadow: 0 16px 36px rgba(62, 44, 35, 0.12);
+}
+
+.journal-panel-narrow {
+  max-width: 520px;
+  margin: 24px auto 0;
+}
+
+.journal-panel-wide {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.journal-title {
+  color: #3e2c23;
+  font-weight: 800;
+}
+
+.journal-muted {
+  color: #6b625a;
+}
+
+.journal-label {
+  color: #5d4435;
+  font-weight: 700;
+}
+
+.journal-input,
+.journal-input:focus {
+  background: #fffaf3;
+  border-color: #cdb69f;
+  color: #3e2c23;
+  box-shadow: none;
+}
+
+.journal-input:focus {
+  border-color: #9f7655;
+}
+
+.journal-primary {
+  background: #8d5f3d;
+  border-color: #8d5f3d;
+  color: #fffaf3;
+}
+
+.journal-primary:hover,
+.journal-primary:focus {
+  background: #744b30;
+  border-color: #744b30;
+  color: #fffaf3;
+}
+
+.journal-secondary {
+  border-color: #8d5f3d;
+  color: #5d4435;
+}
+
+.journal-secondary:hover,
+.journal-secondary:focus {
+  background: #ead8c4;
+  border-color: #744b30;
+  color: #3e2c23;
+}
+
+.journal-link {
+  color: #8d5f3d;
+  font-weight: 700;
+}
+
+.journal-link:hover {
+  color: #744b30;
+}
+
+.journal-status {
+  color: #5d4435;
+  font-weight: 600;
+}
+
+.journal-error {
+  color: #9b2f24;
+  font-weight: 700;
+}
